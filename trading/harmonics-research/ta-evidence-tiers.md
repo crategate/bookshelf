@@ -1,0 +1,12 @@
+---
+name: ta-evidence-tiers
+description: Three-tier evidence taxonomy for level/geometry TA as established
+  11/26/26 with verified citations (Osler order-book, LMW 2000, Fib/harmonics =
+  none)
+metadata:
+  node_type: memory
+  type: reference
+  originSessionId: sess_82b74128-16b8-4109-81eb-0086ad63b362
+---
+
+Established with Kev 11/26/26. Tier 1, levels at unambiguous coordinates (round numbers, prior swing extremes, old multi-touch trendlines, widely shared MAs like 200DMA): real microstructure data, Osler FRBNY order-book studies (~9,700 dealer orders, 5x stop density at round numbers, stops just beyond S/R, price cascades, intraday predictive content in FX; "Support for Resistance" EPR 2000, "Stop-Loss Orders and Price Cascades" JIMF 2005). Money behind it literally = the clustered orders themselves (dealer/market-maker inventory behavior). FX-intraday is direct evidence, equities/swing horizon is mechanism extension. Tier 2, classic chart geometry (H&S, double tops/bottoms, triangles, rectangles, broadening): one credible test, Lo-Mamaysky-Wang J. Finance 2000, kernel regression + bootstrap, US stocks 1962-96, several patterns conditionally informative (per tradicted follow-up: 10/10 significant on Nasdaq, 5/10 NYSE/AMEX), stronger with volume, decaying in later subperiods, NO after-cost profit demonstrated. Osler also has "Head and Shoulders, Not Just a Flaky Pattern" (NY Fed SR 87). Tier 3, Fibonacci ratios and harmonic XABCD: no credible direct validation, dedicated literature thin/low-tier/mixed (Pakistan PSX study, Gurrib energy, Macalester undergrad thesis 403-walled unverified), no study isolates Fib-ratio effect from co-located prior structure, no verified capital conditioned on ratios. One direct rigorous test exists and it refuted the time dimension, Batchelor & Ramyar "Magic Numbers in the Dow" (Cass Business School, ~century of Dow turning points, no Fib time clustering, Economist "Technical failure" 9/21/06); the price dimension has never been properly tested, see [[fibonacci-nature-myth-debunk]]. Key confound: 61.8% of a visible swing frequently lands near prior structure anyway, so Fib users harvest Tier 1 stops and credit the ratio. Practical heuristic given to Kev: rank levels by ambiguity, unambiguous coordinates can coordinate order flow, ambiguous ones (Fib zones, PRZs) cannot. His FSLR wall (prior high + 200DMA) was Tier 1, the cypher PRZ Tier 3. Links — [[kev-ta-education-pivot]], [[harmonics-field-sociology]], [[fslr-nov2026-chart-analysis]].
