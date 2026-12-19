@@ -10,6 +10,7 @@ Every idea worked on with an agent, and every skill worth keeping, filed so an a
 4. Duplication is fine. If two books need the same piece, copy it.
 5. Read in three steps. `CATALOG.md`, then the book's map, then the chapter's map, then only the pieces that match the task.
 6. `audience: private` on a book or a chapter means it never loads on its own.
+7. Modularize incoming or substantially revised skills by task; the import and reference-loading rules are in `skills/README.md`.
 
 ## What the one-liners are for
 

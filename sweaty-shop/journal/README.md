@@ -11,5 +11,5 @@ Generated engineering logs. Search or read on demand; never inject a whole journ
 
 ## Pieces
 
-- [Journal, 2026-12](2026-12.md): 1 shift.
+- [Journal, 2026-12](2026-12.md): 2 shifts.
 - [Session notes](notes.md): Hand-written notes from any harness. Read at closeout when generated journals are insufficient.
